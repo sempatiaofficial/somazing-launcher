@@ -1,2 +1,3 @@
 # somazing-launcher
-official launcher somazing
+
+Официальный лаунчер проекта Somazing Online.
